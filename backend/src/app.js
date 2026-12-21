@@ -17,6 +17,14 @@ const { notFoundHandler, errorHandler } = require('./middleware/error.middleware
 
 const app = express();
 
+// Basic health check endpoint
+app.get('/', (req, res) => {
+  res.json({
+    success: true,
+    message: 'E-commerce API is running'
+  });
+});
+
 // Security headers
 app.use(helmet());
 
