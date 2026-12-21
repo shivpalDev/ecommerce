@@ -10,7 +10,7 @@ const swaggerSpec = {
   },
   servers: [
     {
-      url: `http://localhost:${PORT}`,
+      url: process.env.API_URL || `http://localhost:${PORT}`,
       description: 'Local development server',
     },
   ],
